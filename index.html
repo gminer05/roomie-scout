@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Roomie Scout</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="shell">
+    <header class="topbar">
+      <div class="brand"><span class="brand-dot"></span><span>Roomie Scout</span></div>
+      <button class="ghost-button" id="settingsButton" type="button">Settings</button>
+    </header>
+
+    <section class="hero card">
+      <div class="mascot-wrap" aria-label="A cheerful scouting mascot" role="img">
+        <div class="antenna"></div>
+        <div class="mascot">
+          <span class="ear left"></span><span class="ear right"></span>
+          <span class="eye left"></span><span class="eye right"></span>
+          <span class="cheek left"></span><span class="cheek right"></span>
+          <span class="mouth"></span>
+          <span class="body-dot one"></span><span class="body-dot two"></span>
+        </div>
+      </div>
+      <div class="hero-copy">
+        <p class="eyebrow">YOUR HOUSING SCOUT</p>
+        <h1>Hey! I’m on the lookout.</h1>
+        <p class="muted">I’ll check the BYU-Idaho Roommates board for new men’s apartment-complex listings and let you know when I find one.</p>
+        <div class="status-row"><span class="status-pill"><span class="pulse"></span><span id="statusText">Watching</span></span><span class="small-muted">Every 2 hours</span></div>
+      </div>
+    </section>
+
+    <section class="stats-grid">
+      <article class="card stat"><span class="stat-label">NEXT CHECK</span><strong id="nextCheck">In 1h 42m</strong><span class="stat-detail">Today at 6:30 PM</span></article>
+      <article class="card stat"><span class="stat-label">MATCHES FOUND</span><strong id="matchCount">0</strong><span class="stat-detail">This monitoring period</span></article>
+      <article class="card stat"><span class="stat-label">MONITORING UNTIL</span><strong>Dec 15</strong><span class="stat-detail">One-week watch</span></article>
+    </section>
+
+    <section class="content-grid">
+      <article class="card activity-card">
+        <div class="section-heading"><div><p class="eyebrow">ACTIVITY</p><h2>Recent checks</h2></div><button class="text-button" id="checkNow" type="button">Check now</button></div>
+        <div id="activityList" class="activity-list"><div class="activity"><span class="activity-icon">✓</span><div><strong>Roommates board checked</strong><p>No new matches found</p></div><time>Just now</time></div><div class="activity"><span class="activity-icon">✓</span><div><strong>Monitor started</strong><p>Watching public listings</p></div><time>Today</time></div></div>
+      </article>
+      <aside class="card filter-card">
+        <p class="eyebrow">CURRENT FILTER</p><h2>What I’m watching</h2>
+        <div class="filter-row"><span class="filter-icon">⌂</span><div><strong>Roommates</strong><p>Listing category</p></div></div>
+        <div class="filter-row"><span class="filter-icon">♂</span><div><strong>Men’s housing</strong><p>Apartment complexes</p></div></div>
+        <div class="filter-row"><span class="filter-icon">↗</span><div><strong>New listings only</strong><p>No duplicate alerts</p></div></div>
+        <button class="primary-button" id="pauseButton" type="button">Pause monitor</button>
+      </aside>
+    </section>
+    <footer>Public listings only · No login required · <a href="https://web.byui.edu/housingboard/" target="_blank" rel="noreferrer">Open Housing Board ↗</a></footer>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
